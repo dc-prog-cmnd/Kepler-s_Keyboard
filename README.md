@@ -52,4 +52,5 @@ A.I. and the ZMK guide helped me here because ZMK was troubling to figure out, b
 Wood for making the case out of: I already own
 
 Total: $125.15
-Total plus Tax and Shipping estimate: $192.65
+
+Total Estimate with Tax and Shipping: $192.65
