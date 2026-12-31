@@ -55,6 +55,6 @@ I made a separate repository for the ZMK setup and ended up just transferring th
 
 Wood for making the case out of: I already own
 
-Total: $125.15
+Total: $132.15
 
-Total Estimate with Tax and Shipping: $192.65
+Total Estimate with Tax and Shipping: $199.65
