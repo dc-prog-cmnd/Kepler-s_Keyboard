@@ -4,9 +4,8 @@ I started this a while ago, and I learned a lot of new things about electronics 
 I finished the case, and I think that I'll make it out of wood. My school has got some saws for me to work with, and I think it'll be a fun challenge. I chose a sandwich mount because this is my first keyboard I designed, and it wasn't as difficult to design as the others. 
 
 # Schematic
-<img width="1007" height="702" alt="image" src="https://github.com/user-attachments/assets/3cfc6aba-21a9-4b2a-984e-a170de462df6" />
+<img width="1353" height="625" alt="image" src="https://github.com/user-attachments/assets/2d47f7bc-8c8c-4310-9876-a51c0b4f5ff3" />
 The build uses a nice!nano, similar to many other custom builds. I went with an encoder to make a little bit more unique. 
-<img width="872" height="594" alt="matrix" src="https://github.com/user-attachments/assets/f105618c-fa53-4c5c-86c8-5b4e00c656d9" />
 
 I tried going with a squarish matrix so the routing step was a little harder than it needed to be (more information about the process in my journal), but I eventually got it done. 
 
