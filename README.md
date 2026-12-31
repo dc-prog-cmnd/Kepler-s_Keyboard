@@ -15,10 +15,10 @@ I tried going with a squarish matrix so the routing step was a little harder tha
 
 This is the 4th or 5th iteration of the PCB because of problems I encountered with wiring the keys. I based the design on the Keycool 84. 
 
-# TOP Plate
-<img width="703" height="373" alt="image" src="https://github.com/user-attachments/assets/356494d8-718c-4d1b-8b24-eda9cc58023c" />
+# Plate
+<img width="718" height="380" alt="image" src="https://github.com/user-attachments/assets/6248038d-2310-4dc4-84be-d1a120d0b26a" />
 
-I'm using a sandwich mount for the keyboard, so this PCB will be my plate.
+I'm using a sandwich mount for the keyboard, so this PCB will be my plate. (I almost forgot to add the holes for the encoder and the reset button.)
 
 # Firmware 
 A.I. and the ZMK guide helped me here because ZMK was troubling to figure out, but I eventually got it.
