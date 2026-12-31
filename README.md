@@ -8,7 +8,7 @@ I finished the case, and I think that I'll make it out of wood. My school has go
 The build uses a nice!nano, similar to many other custom builds. I went with an encoder to make a little bit more unique. 
 <img width="872" height="594" alt="matrix" src="https://github.com/user-attachments/assets/f105618c-fa53-4c5c-86c8-5b4e00c656d9" />
 
-I tried going with a squarish matrix so the wiring was a little harder than it needed to be (more information about the process in my journal), but I eventually got it done. 
+I tried going with a squarish matrix so the routing step was a little harder than it needed to be (more information about the process in my journal), but I eventually got it done. 
 
 # PCB
 <img width="645" height="317" alt="image" src="https://github.com/user-attachments/assets/0e687d55-ab08-40c4-b4d4-b36a6be91e0a" />
