@@ -37,7 +37,7 @@ A.I. and the ZMK guide helped me here because ZMK was troubling to figure out, b
 
 (84) PCB mount Gateron switches: $14.40 https://tinyurl.com/54yru97z
 
-(84) Blank White DSA Keycaps: $15.00 https://tinyurl.com/f6jrkf4b
+(84) KeyCaps: $15.00 https://tinyurl.com/f6jrkf4b
 
 (1) Push-button THT Switch: $2.85 https://tinyurl.com/bdfx883y
 
