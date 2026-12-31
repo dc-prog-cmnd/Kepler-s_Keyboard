@@ -12,10 +12,12 @@ I tried going with a squarish matrix so the routing step was a little harder tha
 
 # PCB
 <img width="645" height="317" alt="image" src="https://github.com/user-attachments/assets/0e687d55-ab08-40c4-b4d4-b36a6be91e0a" />
+
 This is the 4th or 5th iteration of the PCB because of problems I encountered with wiring the keys. I based the design on the Keycool 84. 
 
 # TOP Plate
 <img width="703" height="373" alt="image" src="https://github.com/user-attachments/assets/356494d8-718c-4d1b-8b24-eda9cc58023c" />
+
 I'm using a sandwich mount for the keyboard, so this PCB will be my plate.
 
 # Firmware 
