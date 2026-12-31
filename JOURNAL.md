@@ -48,3 +48,12 @@ I took a little bit of a break... But I came back stronger than ever. I finished
 cool right?!
 <img width="1386" height="794" alt="image" src="https://github.com/user-attachments/assets/17baa8ea-b94e-4253-a7a2-a8c9c3ee2168" />
 (Time Spent: 6 hours 30 minutes)
+
+# December 27-31
+I'm back... It got rejected. (Most because I'm an idiot) I forgot to add the keys and keycaps as well as finish the BOM. 
+<img width="1036" height="632" alt="image" src="https://github.com/user-attachments/assets/05358f89-dda7-449f-bee0-afd603b80a36" />
+
+Anyways I locked in and finished the assembly file. 
+
+Also, I completely forgot that the plate was supposed to have a hole for the encoder and reset button so I fixed that as well.
+(Time Spent: 2 hours)
