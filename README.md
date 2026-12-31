@@ -45,4 +45,8 @@ A.I. and the ZMK guide helped me here because ZMK was troubling to figure out, b
 
 (1) Lithium Battery 110mAh: $3.00 https://tinyurl.com/4nub9pdh
 
+(1) Plate: $106.26
+
+(1) PCB: $ 87.97
+
 Wood for making the case out of: I already own
