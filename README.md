@@ -24,6 +24,8 @@ A.I. and the ZMK guide helped me here because ZMK was troubling to figure out, b
 I made a separate repository for the ZMK setup and ended up just transferring the files over to the firmware folder of this repo. 
 The ZMK Firmware docs explain how to flash the uf2 files (https://v0-3-branch.zmk.dev/docs/user-setup)
 
+# Case/Assembly
+I am going to make the case out of leftover wood that my school isn't going to use. I will likely get help from our ELAB teacher to operate the machinery. So, I will update with more complete steps on how to make the wooden case when the case is nearing completion. Other than that, you just have to mainly solder the diodes and key switches on for the PCB. I will likely upload a timelapse of the assembly once everything arrives.
 
 (all steps in designing are in the journal in my repo)
 
