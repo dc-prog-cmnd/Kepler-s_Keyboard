@@ -1,5 +1,5 @@
 # Kepler's keyboard: A custom 75% Keyboard.
-I started this a while ago, and I learned a lot of new things about electronics and design as a result. It was one of the most frustrating things I have ever done, but I think that the final product will turn out well (fingers crossed)
+I started this a while ago, and I learned a lot of new things about electronics and design as a result. I started because I had a friend whose keyboard broke, and they usually buy really cheap membrane keyboards because mechanical ones are more expensive. So, I thought it couldn't be that hard to make one from scratch. (It was) So I'm planning to give it to them once I have it fully built. It was one of the most frustrating things I have ever done, but I think that the final product will turn out well (fingers crossed)
 <img width="1036" height="632" alt="keyboardpic" src="https://github.com/user-attachments/assets/adcc92fe-b48a-4f0b-b2c8-c549f937cfaa" />
 I finished the case, and I think that I'll make it out of wood. My school has got some saws for me to work with, and I think it'll be a fun challenge. I chose a sandwich mount because this is my first keyboard I designed, and it wasn't as difficult to design as the others. 
 
@@ -22,6 +22,7 @@ I'm using a sandwich mount for the keyboard, so this PCB will be my plate. (I al
 # Firmware 
 A.I. and the ZMK guide helped me here because ZMK was troubling to figure out, but I eventually got it.
 I made a separate repository for the ZMK setup and ended up just transferring the files over to the firmware folder of this repo. 
+The ZMK Firmware docs explain how to flash the uf2 files (https://v0-3-branch.zmk.dev/docs/user-setup)
 
 
 (all steps in designing are in the journal in my repo)
