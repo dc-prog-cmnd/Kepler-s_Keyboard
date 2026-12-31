@@ -29,12 +29,20 @@ A.I. and the ZMK guide helped me here because ZMK was troubling to figure out, b
 
 
 # Bill of Materials (BOM) 
-(4) 25 mm M2 screws
-(1) Nice!nano Microcontroller 
-(88) 1N4148W switching diodes 
-(84) Cherry MX Red Switches
-(84) Blank White DSA Keycaps
-(1) Push-button THT Switch 
-(1) Alps EC11E Rotary Encoder 
-(1) Lithium Battery 110mAh: 
-(4) Brass set heat inserts
+(50) 25 mm M2 screws: $2.53 https://tinyurl.com/5n98z2yz
+
+(1) Nice!nano Microcontroller: $25.00 https://tinyurl.com/3tfursab
+
+(88) 1N4148W switching diodes: $1.48 https://tinyurl.com/yuc56zxs
+
+(84) PCB mount Gateron switches: $14.40 https://tinyurl.com/54yru97z
+
+(84) Blank White DSA Keycaps: $15.00 https://tinyurl.com/f6jrkf4b
+
+(1) Push-button THT Switch: $2.85 https://tinyurl.com/bdfx883y
+
+(1) Alps EC11E Rotary Encoder: $3.09 https://tinyurl.com/cxuhwpzk
+
+(1) Lithium Battery 110mAh: $3.00 https://tinyurl.com/4nub9pdh
+
+Wood for making the case out of: I already own
